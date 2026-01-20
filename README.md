@@ -4,11 +4,15 @@
 
 # Last updated
 
-- 19-01-2026
+- 20-01-2026
 
 # Creates a global json
 
 dotnet new globaljson --sdk-version 10.0.100 --force
+
+# Try the React 19 frontend for testing the Web API
+
+- [`The React Client at GitHub`](https://github.com/persteenolsen/react-jwt-auth-client) - The React client using JWT Authentication
 
 # Functionality of the Web App
 
